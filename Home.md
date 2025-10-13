@@ -8,12 +8,6 @@
 
 # C2 Structure
 
-![](https://github.com/Async-Mayeul/Axolotl/blob/axo-10-c2-amelioration/wiki/img/axo_schema.png)
-
-Traffic directed to Axolotl C2 is filtered by an AWS Lambda Function, then sent to the C2 server.
-
-When this AWS Lambda Function goes down, the attacker can make a transaction on a Solana wallet to communicate the IP address of the new AWS Lambda Function to the agent/implant.
-
 **NOTE**: More information about the use of Solana is available on the Blockchain page.
 
 The Axolotl C2 console interface offers 3 main commands:
